@@ -45,7 +45,7 @@ The visual identity includes:
 
 All website images use the WebP format.
 
-The planned image collection contains:
+The image collection contains:
 
 - One author portrait.
 - Five book mockups.
