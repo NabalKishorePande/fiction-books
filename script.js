@@ -94,7 +94,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     } catch (error) {
       statusMessage.textContent =
-        "A connection problem occurred. Please try again or email er nawal67@gmail.com directly.";
+        "A connection problem occurred. Please try again or email ernawal67@gmail.com directly.";
 
       statusMessage.style.color = "#b42318";
     } finally {
