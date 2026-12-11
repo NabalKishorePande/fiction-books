@@ -1113,3 +1113,111 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ==================================================
+   DESKTOP AND TABLET
+   HEADINGS ABOVE ILLUSTRATIONS
+================================================== */
+
+@media (min-width: 701px) {
+
+  /* HERO: TEXT FIRST, ILLUSTRATION BELOW */
+
+  .hero-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    min-height: 0;
+    align-items: stretch;
+    background: var(--bg-deep);
+  }
+
+  .hero-content {
+    grid-row: 1;
+    padding-top: 85px;
+    padding-bottom: 65px;
+  }
+
+  .hero-background {
+    position: relative;
+    grid-row: 2;
+    inset: auto;
+    width: 100%;
+    height: clamp(300px, 42vw, 540px);
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+  }
+
+  .hero-overlay {
+    display: none;
+  }
+
+
+  /* BOOK CARDS: CATEGORY AND TITLE ABOVE COVER */
+
+  .book-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto auto auto;
+    align-content: start;
+  }
+
+  .book-card-content {
+    display: contents;
+  }
+
+  .book-card-content .book-category {
+    grid-row: 1;
+    padding: 25px 25px 0;
+  }
+
+  .book-card-content h3 {
+    grid-row: 2;
+    padding: 8px 25px 17px;
+    margin: 0;
+  }
+
+  .book-image-link {
+    grid-row: 3;
+  }
+
+  .book-card-content > p:not(.book-category):not(.book-meta) {
+    grid-row: 4;
+    margin: 0;
+    padding: 20px 25px 0;
+  }
+
+  .book-card-content .book-meta {
+    grid-row: 5;
+    margin: 0;
+    padding: 15px 25px 0;
+  }
+
+  .book-card-content .text-link {
+    grid-row: 6;
+    margin: 17px 25px 25px;
+  }
+
+
+  /* AUTHOR: INTRODUCTION ABOVE PORTRAIT */
+
+  .author-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .author-content {
+    order: 1;
+    width: 100%;
+    max-width: 820px;
+    margin-inline: auto;
+  }
+
+  .author-image {
+    order: 2;
+    width: 100%;
+    max-width: 380px;
+    margin-inline: auto;
+  }
+}
